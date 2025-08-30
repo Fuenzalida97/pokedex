@@ -46,12 +46,12 @@ Sigue estos pasos para ejecutar el proyecto en tu máquina local.
 
 1.  **Clona el repositorio:**
     ```bash
-    git clone [URL_DE_TU_REPOSITORIO]
+    git clone https://github.com/Fuenzalida97/pokedex
     ```
 
 2.  **Navega al directorio del proyecto:**
     ```bash
-    cd pinflag-poke
+    cd pokedex
     ```
 
 3.  **Instala las dependencias:**
